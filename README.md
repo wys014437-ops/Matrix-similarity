@@ -22,6 +22,7 @@ A standard approach to determine similarity is to compute successive powers of $
 
 - [PDF version](./matrix-similarity.pdf)
 - [Markdown version](./matrix-similarity.md)
+**Note:** For the best reading experience, I recommend opening the Markdown file in Obsidian.
 
 ## Feedback
 
